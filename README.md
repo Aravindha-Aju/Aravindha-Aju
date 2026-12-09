@@ -1,3 +1,3 @@
 <div align="center">
-  <img src="./profile.jpg" width="250" alt="Aravindha">
+  <img src="./assets/your-image-name.png" width="100%" alt="Profile Banner">
 </div>
