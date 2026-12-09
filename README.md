@@ -146,6 +146,6 @@ System Administration
 
 <div align="center">
 
-**ENGINEERED WITH CURIOSITY. BUILT WITH PURPOSE.**
+**It's not who I am underneath, but what I do that defines me.**
 
 </div>
