@@ -96,13 +96,18 @@ System Administration
 
 ---
 
+
 <h3 align="center">GITHUB STATISTICS</h3>
 
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=Aravindha-Aju&show_icons=true&theme=transparent&hide_border=true" />
+<img src="https://img.shields.io/github?username=Aravindha-Aju&style=for-the-badge&logo=github&label=GITHUB" />
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Aravindha-Aju&layout=compact&theme=transparent&hide_border=true" />
+<img src="https://img.shields.io/github/followers/Aravindha-Aju?style=for-the-badge&logo=github&label=FOLLOWERS" />
+
+<img src="https://img.shields.io/github/stars/Aravindha-Aju?style=for-the-badge&logo=github&label=TOTAL%20STARS" />
+
+<img src="https://img.shields.io/github/last-commit/Aravindha-Aju/Aravindha-Aju?style=for-the-badge&logo=github&label=LAST%20UPDATE" />
 
 </div>
 
