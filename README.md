@@ -3,8 +3,6 @@
 </div>
  <div align="center">
 
-<img src="./profile.jpg" width="100%" alt="Aravindha Profile Banner">
-
 # ARAVINDHA
 
 **Artificial Intelligence & Data Science Student**
