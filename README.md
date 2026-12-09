@@ -3,86 +3,70 @@
 </div>
  <div align="center">
 
-# ARAVINDHA
+# ARAVINDHA AJU
 
-**Artificial Intelligence & Data Science Student**
+**Engineer**
 
-*Engineering ideas into reality.*
+*Building systems. Exploring technology. Engineering ideas.*
 
-[GitHub](https://github.com/Aravindha-Aju) · [Repositories](https://github.com/Aravindha-Aju?tab=repositories)
-
-</div>
+\</div>
 
 ---
 
-## ABOUT
+\<h3 align="center">TECHNICAL INTERESTS\</h3>
 
-I'm an undergraduate student pursuing B.Tech in Artificial Intelligence and Data Science, interested in building intelligent systems, exploring cybersecurity, and understanding the engineering behind modern technology.
+\<div align="center">
 
-I enjoy working on practical projects, experimenting with new technologies, and continuously expanding my technical knowledge.
+Artificial Intelligence · Machine Learning · Cybersecurity
 
-- 🎓 B.Tech — Artificial Intelligence & Data Science
-- 🤖 Interested in AI, Machine Learning and intelligent systems
-- 🔐 Exploring Cybersecurity and threat analysis
-- 🐧 Learning Linux and system administration
-- 💻 Focused on practical software development
+Linux & Operating Systems · Software Engineering · System Architecture
 
-## TECHNICAL SKILLS
+\</div>
 
-| Category | Technologies |
-|---|---|
-| Languages | Python, Java, C, TypeScript |
-| AI / ML | Machine Learning, AI, Data Science |
-| Cybersecurity | Threat Analysis, Security Tools |
-| Systems | Linux, Windows |
-| Developer Tools | Git, GitHub, VS Code |
+\<br>
 
-## FEATURED PROJECTS
+\<h3 align="center">TECHNOLOGIES & TOOLS\</h3>
 
-### 01. AI Cyber Threat Intelligence
-AI-driven cybersecurity project focused on threat intelligence and security analysis.
+\<div align="center">
 
-[View Repository](https://github.com/Aravindha-Aju/Ai-Cyber-Threat-Intelligence)
+\<img src="[https://skillicons.dev/icons?i=python,java,c,ts,linux,git,github,vscode&theme=dark](https://skillicons.dev/icons?i=python,java,c,ts,linux,git,github,vscode\&theme=dark)" />
 
-### 02. Autonomous Rocket Landing
-An autonomous rocket landing project exploring intelligent control and landing systems.
+\</div>
 
-[View Repository](https://github.com/Aravindha-Aju/Autonomous-Rocket-landing)
+\<br>
 
-### 03. Cyber Lab
-A collection of practical cybersecurity experiments and security utilities.
+\<h3 align="center">SELECTED PROJECTS\</h3>
 
-[View Repository](https://github.com/Aravindha-Aju/Cyber-Lab)
+\<table>   \<tr>     \<td width="50%">       \<b>AI Cyber Threat Intelligence\</b>\<br>       AI-powered cybersecurity and threat analysis.       \<br>\<br>       \<a href="[https://github.com/Aravindha-Aju/Ai-Cyber-Threat-Intelligence](https://github.com/Aravindha-Aju/Ai-Cyber-Threat-Intelligence)">View Repository →\</a>     \</td>     \<td width="50%">       \<b>Autonomous Rocket Landing\</b>\<br>       Exploring autonomous control and landing systems.       \<br>\<br>       \<a href="[https://github.com/Aravindha-Aju/Autonomous-Rocket-landing](https://github.com/Aravindha-Aju/Autonomous-Rocket-landing)">View Repository →\</a>     \</td>   \</tr>   \<tr>     \<td width="50%">       \<b>Cyber Lab\</b>\<br>       Practical cybersecurity tools and experiments.       \<br>\<br>       \<a href="[https://github.com/Aravindha-Aju/Cyber-Lab](https://github.com/Aravindha-Aju/Cyber-Lab)">View Repository →\</a>     \</td>     \<td width="50%">       \<b>Poseidon Maritime Forensics\</b>\<br>       AI-based oil spill detection and vessel attribution.       \<br>\<br>       \<a href="[https://github.com/Aravindha-Aju/Poseidon-Maritime-Forensics](https://github.com/Aravindha-Aju/Poseidon-Maritime-Forensics)">View Repository →\</a>     \</td>   \</tr> \</table>
 
-### 04. Poseidon Maritime Forensics
-AI-based oil spill detection and vessel source attribution system.
+\<br>
 
-[View Repository](https://github.com/Aravindha-Aju/Poseidon-Maritime-Forensics)
+\<h3 align="center">CURRENTLY EXPLORING\</h3>
 
-## CURRENTLY EXPLORING
+\<div align="center">
 
-- Artificial Intelligence & Machine Learning
-- Cybersecurity and Digital Forensics
-- Linux and Operating Systems
-- Backend Development
-- System Architecture
+Linux Internals · Machine Learning Systems · Cyber Threat Intelligence
 
-## GITHUB STATISTICS
+Backend Engineering · System Administration
 
-<div align="center">
+\</div>
 
-<img src="https://github-readme-stats.vercel.app/api?username=Aravindha-Aju&show_icons=true&theme=github_dark&hide_border=true" width="49%">
+\<br>
 
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Aravindha-Aju&layout=compact&theme=github_dark&hide_border=true" width="49%">
+\<h3 align="center">GITHUB STATISTICS\</h3>
 
-</div>
+\<div align="center">
+
+\<img width="49%" src="[https://github-readme-stats.vercel.app/api?username=Aravindha-Aju&show_icons=true&theme=transparent&hide_border=true&rank_icon=github](https://github-readme-stats.vercel.app/api?username=Aravindha-Aju\&show_icons=true\&theme=transparent\&hide_border=true\&rank_icon=github)" />
+
+\<img width="49%" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=Aravindha-Aju&layout=compact&theme=transparent&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=Aravindha-Aju\&layout=compact\&theme=transparent\&hide_border=true)" />
+
+\</div>
 
 ---
 
-<div align="center">
+\<div align="center">
 
-**BUILD · EXPERIMENT · LEARN · REPEAT**
+**ENGINEERED WITH CURIOSITY. BUILT WITH PURPOSE.**
 
-*Always exploring. Always building.*
-
-</div>
+\</div>
