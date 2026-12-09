@@ -126,11 +126,12 @@ System Administration
 ---
 
 
+
 <h3 align="center">GITHUB STATISTICS</h3>
 
 <div align="center">
 
-<img src="https://img.shields.io/github?username=Aravindha-Aju&style=for-the-badge&logo=github&label=GITHUB" />
+<img src="https://komarev.com/ghpvc/?username=Aravindha-Aju&style=for-the-badge&color=blue&label=PROFILE+VIEWS" />
 
 <img src="https://img.shields.io/github/followers/Aravindha-Aju?style=for-the-badge&logo=github&label=FOLLOWERS" />
 
@@ -139,6 +140,7 @@ System Administration
 <img src="https://img.shields.io/github/last-commit/Aravindha-Aju/Aravindha-Aju?style=for-the-badge&logo=github&label=LAST%20UPDATE" />
 
 </div>
+
 
 ---
 
