@@ -7,7 +7,7 @@
 
 **Engineer**
 
-*Building systems. Exploring technology. Engineering ideas.*
+*Sometimes you gotta run before you can walk..*
 
 </div>
 
