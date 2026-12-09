@@ -48,10 +48,18 @@ Linux & Operating Systems · Software Engineering · System Architecture
   <img src="https://skillicons.dev/icons?i=html,css,js,react,nodejs&theme=dark" />
 </div>
 
+
 <h4 align="center">DATA & MACHINE LEARNING</h4>
+
 <div align="center">
-  <img src="https://skillicons.dev/icons?i=python,pandas,sklearn,tensorflow,pytorch,mysql&theme=dark" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" width="55" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pandas/pandas-original.svg" width="55" />
+  <img src="https://skillicons.dev/icons?i=sklearn" />
+  <img src="https://skillicons.dev/icons?i=tensorflow" />
+  <img src="https://skillicons.dev/icons?i=pytorch" />
+  <img src="https://skillicons.dev/icons?i=mysql" />
 </div>
+
 
 
 ---
