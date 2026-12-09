@@ -25,13 +25,34 @@ Linux & Operating Systems · Software Engineering · System Architecture
 
 ---
 
+
 <h3 align="center">TECHNOLOGIES & TOOLS</h3>
 
+<h4 align="center">PROGRAMMING LANGUAGES</h4>
 <div align="center">
-
-<img src="https://skillicons.dev/icons?i=python,java,c,ts,linux,git,github,vscode&theme=dark" />
-
+  <img src="https://skillicons.dev/icons?i=python,java,c,ts&theme=dark" />
 </div>
+
+<h4 align="center">DEVELOPMENT TOOLS</h4>
+<div align="center">
+  <img src="https://skillicons.dev/icons?i=git,github,vscode,visualstudio&theme=dark" />
+</div>
+
+<h4 align="center">OPERATING SYSTEMS</h4>
+<div align="center">
+  <img src="https://skillicons.dev/icons?i=linux,ubuntu,arch,kali,windows&theme=dark" />
+</div>
+
+<h4 align="center">WEB TECHNOLOGIES</h4>
+<div align="center">
+  <img src="https://skillicons.dev/icons?i=html,css,js,react,nodejs&theme=dark" />
+</div>
+
+<h4 align="center">DATA & MACHINE LEARNING</h4>
+<div align="center">
+  <img src="https://skillicons.dev/icons?i=python,numpy,sklearn,tensorflow,pytorch,mysql&theme=dark" />
+</div>
+
 
 ---
 
