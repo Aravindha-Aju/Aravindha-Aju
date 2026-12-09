@@ -50,7 +50,7 @@ Linux & Operating Systems · Software Engineering · System Architecture
 
 <h4 align="center">DATA & MACHINE LEARNING</h4>
 <div align="center">
-  <img src="https://skillicons.dev/icons?i=python,numpy,sklearn,tensorflow,pytorch,mysql&theme=dark" />
+  <img src="https://skillicons.dev/icons?i=python,pandas,sklearn,tensorflow,pytorch,mysql&theme=dark" />
 </div>
 
 
