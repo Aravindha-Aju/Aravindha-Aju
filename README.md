@@ -30,7 +30,7 @@ Linux & Operating Systems · Software Engineering · System Architecture
 
 <h4 align="center">PROGRAMMING LANGUAGES</h4>
 <div align="center">
-  <img src="https://skillicons.dev/icons?i=python,java,c,ts&theme=dark" />
+  <img src="https://skillicons.dev/icons?i=python,java,c,ts,rust&theme=dark" />
 </div>
 
 <h4 align="center">DEVELOPMENT TOOLS</h4>
@@ -45,7 +45,7 @@ Linux & Operating Systems · Software Engineering · System Architecture
 
 <h4 align="center">WEB TECHNOLOGIES</h4>
 <div align="center">
-  <img src="https://skillicons.dev/icons?i=html,css,js,react,nodejs&theme=dark" />
+  <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,nodejs,express,tailwind,vite&theme=dark" />
 </div>
 
 
