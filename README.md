@@ -30,7 +30,7 @@ Linux & Operating Systems · Software Engineering · System Architecture
 
 <h4 align="center">PROGRAMMING LANGUAGES</h4>
 <div align="center">
-  <img src="https://skillicons.dev/icons?i=python,java,c,ts,rust&theme=dark" />
+  <img src="https://skillicons.dev/icons?i=python,java,c,ts,rust,bash&theme=dark" />
 </div>
 
 <h4 align="center">DEVELOPMENT TOOLS</h4>
