@@ -45,7 +45,7 @@ Linux & Operating Systems · Software Engineering · System Architecture
 
 <h4 align="center">WEB TECHNOLOGIES</h4>
 <div align="center">
-  <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,nodejs,express,tailwind,vite&theme=dark" />
+  <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,nodejs,vite&theme=dark" />
 </div>
 
 
